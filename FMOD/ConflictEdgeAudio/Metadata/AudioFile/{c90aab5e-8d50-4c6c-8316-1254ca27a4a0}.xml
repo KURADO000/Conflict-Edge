@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{c90aab5e-8d50-4c6c-8316-1254ca27a4a0}">
+		<property name="assetPath">
+			<value>SFX/Jailer/Spear_lunge3.ogg</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>1</value>
+		</property>
+		<property name="length">
+			<value>2.7400833333333332</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{1f1ad41f-b8b1-4a19-8729-6c029d63908c}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{99edefef-ef38-46fb-8ef9-f680861367da}">
+		<property name="assetPath">
+			<value>BGM/DMC-Vergil Start.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>149.47265306122449</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{1f1ad41f-b8b1-4a19-8729-6c029d63908c}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,1547 @@
+fileFormatVersion: 2
+guid: 7d2c547671053c94c8a49df792e6e6c0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7467174009616866875
+    second: Options BG_0
+  - first:
+      213: 2085323991746288247
+    second: Options BG_1
+  - first:
+      213: -4559004465832572347
+    second: Options BG_2
+  - first:
+      213: -231919009364649803
+    second: Options BG_3
+  - first:
+      213: -4427778731175159573
+    second: Options BG_4
+  - first:
+      213: 1146174460688550833
+    second: Options BG_5
+  - first:
+      213: -420682634647742609
+    second: Options BG_6
+  - first:
+      213: -2472698516652322989
+    second: Options BG_7
+  - first:
+      213: -6945050656644540538
+    second: Options BG_8
+  - first:
+      213: -2363006837642981437
+    second: Options BG_9
+  - first:
+      213: -3843502886604971129
+    second: Options BG_10
+  - first:
+      213: -7727494210346556113
+    second: Options BG_11
+  - first:
+      213: -5475060850944443697
+    second: Options BG_12
+  - first:
+      213: 9102095007694139491
+    second: Options BG_13
+  - first:
+      213: -6073865432089273240
+    second: Options BG_14
+  - first:
+      213: 6043097407748158278
+    second: Options BG_15
+  - first:
+      213: -3360495283153041869
+    second: Options BG_16
+  - first:
+      213: 3352253146838410802
+    second: Options BG_17
+  - first:
+      213: 2850490011585228480
+    second: Options BG_18
+  - first:
+      213: -4553479789472276309
+    second: Options BG_19
+  - first:
+      213: 6691922629609020328
+    second: Options BG_20
+  - first:
+      213: -4276444892461699318
+    second: Options BG_21
+  - first:
+      213: 4920865341562914142
+    second: Options BG_22
+  - first:
+      213: -2998076063173595000
+    second: Options BG_23
+  - first:
+      213: 6748086070807590316
+    second: Options BG_24
+  - first:
+      213: -4282534944247707163
+    second: Options BG_25
+  - first:
+      213: -574028712749075070
+    second: Options BG_26
+  - first:
+      213: -9064344468311671146
+    second: Options BG_27
+  - first:
+      213: 5062820048236972201
+    second: Options BG_28
+  - first:
+      213: -5058849176013568349
+    second: Options BG_29
+  - first:
+      213: 9044159420663920710
+    second: Options BG_30
+  - first:
+      213: 6315251823820321426
+    second: Options BG_31
+  - first:
+      213: 4316084682162918420
+    second: Options BG_32
+  - first:
+      213: 2296206897635281530
+    second: Options BG_33
+  - first:
+      213: -6121379165504785884
+    second: Options BG_34
+  - first:
+      213: 158763640301965890
+    second: Options BG_35
+  - first:
+      213: -131889780636010821
+    second: Options BG_36
+  - first:
+      213: -7904409208586148692
+    second: Options BG_37
+  - first:
+      213: 206018845325797577
+    second: Options BG_38
+  - first:
+      213: -7255264898016058555
+    second: Options BG_39
+  - first:
+      213: -8501772124438885471
+    second: Options BG_40
+  - first:
+      213: 1335583354214131245
+    second: Options BG_41
+  - first:
+      213: 2643727823455723188
+    second: Options BG_42
+  - first:
+      213: 4233431880393380329
+    second: Options BG_43
+  - first:
+      213: 4940822754421581979
+    second: Options BG_44
+  - first:
+      213: 462138622001909257
+    second: Options BG_45
+  - first:
+      213: 4420291128810998058
+    second: Options BG_46
+  - first:
+      213: -297132925256037196
+    second: Options BG_47
+  - first:
+      213: 8216414891119620546
+    second: Options BG_48
+  - first:
+      213: -713020548101203266
+    second: Options BG_49
+  - first:
+      213: -3528201473290878153
+    second: Options BG_50
+  - first:
+      213: -7571332440437022950
+    second: Options BG_51
+  - first:
+      213: -4898765760448018901
+    second: Options BG_52
+  - first:
+      213: -3590188266465773937
+    second: Options BG_53
+  - first:
+      213: -3015424185417107908
+    second: Options BG_54
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Options BG_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1857
+        height: 1080
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1e1c01dc44f5890800000000000000
+      internalID: -7467174009616866875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_1
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 1058
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77a13a93f1f80fc10800000000000000
+      internalID: 2085323991746288247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_2
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 1051
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54a41acc7992bb0c0800000000000000
+      internalID: -4559004465832572347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_3
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 1051
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b8d826c3ee08ccf0800000000000000
+      internalID: -231919009364649803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_4
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 1002
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8564014be5d82c0800000000000000
+      internalID: -4427778731175159573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_5
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 984
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb47fb699708ef00800000000000000
+      internalID: 1146174460688550833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_6
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 973
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6755a66f5f692af0800000000000000
+      internalID: -420682634647742609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_7
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 921
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f8d4eccc53fadd0800000000000000
+      internalID: -2472698516652322989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_8
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 899
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 687db9769393e9f90800000000000000
+      internalID: -6945050656644540538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_9
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 855
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf88780dc9e43fd0800000000000000
+      internalID: -2363006837642981437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_10
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 845
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783e8b60d7229aac0800000000000000
+      internalID: -3843502886604971129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_11
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 826
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25e76c25fc62c490800000000000000
+      internalID: -7727494210346556113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_12
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 831
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcafec70a2da404b0800000000000000
+      internalID: -5475060850944443697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_13
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 794
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360377d3f23215e70800000000000000
+      internalID: 9102095007694139491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_14
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 776
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86c5bcaf19b45bba0800000000000000
+      internalID: -6073865432089273240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_15
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 755
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643b9eb13156dd350800000000000000
+      internalID: 6043097407748158278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_16
+      rect:
+        serializedVersion: 2
+        x: 1831
+        y: 744
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 336894a385f1d51d0800000000000000
+      internalID: -3360495283153041869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_17
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 704
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2362d7ed978958e20800000000000000
+      internalID: 3352253146838410802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_18
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 662
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce26502099fe8720800000000000000
+      internalID: 2850490011585228480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_19
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 643
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba0a590c14acec0c0800000000000000
+      internalID: -4553479789472276309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_20
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 576
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ab5e322d2c7edc50800000000000000
+      internalID: 6691922629609020328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_21
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 581
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f6943270407a4c0800000000000000
+      internalID: -4276444892461699318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_22
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 537
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55836fc4fc6a4440800000000000000
+      internalID: 4920865341562914142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_23
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 532
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880bfec74b1b466d0800000000000000
+      internalID: -2998076063173595000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_24
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 513
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca57f3c478406ad50800000000000000
+      internalID: 6748086070807590316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_25
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 482
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e90be578216194c0800000000000000
+      internalID: -4282534944247707163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_26
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 464
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28577b55de3a808f0800000000000000
+      internalID: -574028712749075070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_27
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 430
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69e71842bbaf43280800000000000000
+      internalID: -9064344468311671146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_28
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 419
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a804e88200c24640800000000000000
+      internalID: 5062820048236972201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_29
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 409
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a60f633a7b5bc9b0800000000000000
+      internalID: -5058849176013568349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_30
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 387
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648fca8331f438d70800000000000000
+      internalID: 9044159420663920710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_31
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 379
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292b2f9f21844a750800000000000000
+      internalID: 6315251823820321426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_32
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 371
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41453dc9620d5eb30800000000000000
+      internalID: 4316084682162918420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_33
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 350
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a4a50f104cddf10800000000000000
+      internalID: 2296206897635281530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_34
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 331
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4223c98d41e7c0ba0800000000000000
+      internalID: -6121379165504785884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_35
+      rect:
+        serializedVersion: 2
+        x: 1834
+        y: 290
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 242527f80ba043200800000000000000
+      internalID: 158763640301965890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_36
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 280
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb6bfab71fe6b2ef0800000000000000
+      internalID: -131889780636010821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_37
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 260
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca465e244b5ed4290800000000000000
+      internalID: -7904409208586148692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_38
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 248
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c82eac5c0debd200800000000000000
+      internalID: 206018845325797577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_39
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 216
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543646ae30f105b90800000000000000
+      internalID: -7255264898016058555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_40
+      rect:
+        serializedVersion: 2
+        x: 1841
+        y: 204
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab80811c43a30a80800000000000000
+      internalID: -8501772124438885471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_41
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 194
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26abd30cf1f88210800000000000000
+      internalID: 1335583354214131245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_42
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 174
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be15e7c27860b420800000000000000
+      internalID: 2643727823455723188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_43
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 161
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e159a39ddb20ca30800000000000000
+      internalID: 4233431880393380329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_44
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 137
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9827771e14519440800000000000000
+      internalID: 4940822754421581979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_45
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 142
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e8961d0a8d96600800000000000000
+      internalID: 462138622001909257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_46
+      rect:
+        serializedVersion: 2
+        x: 1844
+        y: 124
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a290798ac57085d30800000000000000
+      internalID: 4420291128810998058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_47
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 115
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc8a03cd2f50ebf0800000000000000
+      internalID: -297132925256037196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_48
+      rect:
+        serializedVersion: 2
+        x: 1838
+        y: 101
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c13a60afc1960270800000000000000
+      internalID: 8216414891119620546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_49
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 76
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba9fd8d697da16f0800000000000000
+      internalID: -713020548101203266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_50
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 61
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733cc78047f490fc0800000000000000
+      internalID: -3528201473290878153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_51
+      rect:
+        serializedVersion: 2
+        x: 1845
+        y: 61
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f1c5392493de690800000000000000
+      internalID: -7571332440437022950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_52
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 23
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2646a2ee76140cb0800000000000000
+      internalID: -4898765760448018901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_53
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 4
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8638841bc61d2ec0800000000000000
+      internalID: -3590188266465773937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Options BG_54
+      rect:
+        serializedVersion: 2
+        x: 1841
+        y: 11
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3677150eaf0726d0800000000000000
+      internalID: -3015424185417107908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Options BG_0: -7467174009616866875
+      Options BG_1: 2085323991746288247
+      Options BG_10: -3843502886604971129
+      Options BG_11: -7727494210346556113
+      Options BG_12: -5475060850944443697
+      Options BG_13: 9102095007694139491
+      Options BG_14: -6073865432089273240
+      Options BG_15: 6043097407748158278
+      Options BG_16: -3360495283153041869
+      Options BG_17: 3352253146838410802
+      Options BG_18: 2850490011585228480
+      Options BG_19: -4553479789472276309
+      Options BG_2: -4559004465832572347
+      Options BG_20: 6691922629609020328
+      Options BG_21: -4276444892461699318
+      Options BG_22: 4920865341562914142
+      Options BG_23: -2998076063173595000
+      Options BG_24: 6748086070807590316
+      Options BG_25: -4282534944247707163
+      Options BG_26: -574028712749075070
+      Options BG_27: -9064344468311671146
+      Options BG_28: 5062820048236972201
+      Options BG_29: -5058849176013568349
+      Options BG_3: -231919009364649803
+      Options BG_30: 9044159420663920710
+      Options BG_31: 6315251823820321426
+      Options BG_32: 4316084682162918420
+      Options BG_33: 2296206897635281530
+      Options BG_34: -6121379165504785884
+      Options BG_35: 158763640301965890
+      Options BG_36: -131889780636010821
+      Options BG_37: -7904409208586148692
+      Options BG_38: 206018845325797577
+      Options BG_39: -7255264898016058555
+      Options BG_4: -4427778731175159573
+      Options BG_40: -8501772124438885471
+      Options BG_41: 1335583354214131245
+      Options BG_42: 2643727823455723188
+      Options BG_43: 4233431880393380329
+      Options BG_44: 4940822754421581979
+      Options BG_45: 462138622001909257
+      Options BG_46: 4420291128810998058
+      Options BG_47: -297132925256037196
+      Options BG_48: 8216414891119620546
+      Options BG_49: -713020548101203266
+      Options BG_5: 1146174460688550833
+      Options BG_50: -3528201473290878153
+      Options BG_51: -7571332440437022950
+      Options BG_52: -4898765760448018901
+      Options BG_53: -3590188266465773937
+      Options BG_54: -3015424185417107908
+      Options BG_6: -420682634647742609
+      Options BG_7: -2472698516652322989
+      Options BG_8: -6945050656644540538
+      Options BG_9: -2363006837642981437
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

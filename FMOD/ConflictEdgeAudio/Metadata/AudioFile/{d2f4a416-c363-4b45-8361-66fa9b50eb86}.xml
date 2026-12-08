@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{d2f4a416-c363-4b45-8361-66fa9b50eb86}">
+		<property name="assetPath">
+			<value>SFX/Player/Action/flutie8211-slow-running-465221.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>14.423999999999999</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{1f1ad41f-b8b1-4a19-8729-6c029d63908c}</destination>
+		</relationship>
+	</object>
+</objects>

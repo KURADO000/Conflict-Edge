@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="EncodingSetting" id="{e53c8abc-e487-4366-af42-5ff9b1cfefd0}">
+		<property name="encodingFormat">
+			<value>3</value>
+		</property>
+		<property name="quality">
+			<value>37</value>
+		</property>
+		<relationship name="platform">
+			<destination>{8ff6eaff-f168-43e3-958f-5f0c23475dea}</destination>
+		</relationship>
+		<relationship name="encodable">
+			<destination>{8ff6eaff-f168-43e3-958f-5f0c23475dea}</destination>
+		</relationship>
+	</object>
+</objects>

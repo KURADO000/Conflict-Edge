@@ -1,0 +1,57 @@
+# Thư mục tạm & cache của Unity (rất nặng, tự tái tạo khi mở project)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Pp]rofilerCaptures/
+/outputs/
+
+# Thư mục công cụ / IDE cá nhân
+.vs/
+.vscode/
+.idea/
+.gradle/
+.artifact_work/
+
+# File project & solution tự sinh của Visual Studio / C#
+ExportedObj/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# File log & cache của FMOD
+fmod_editor.log
+/FMOD/.cache/
+/FMOD/.user/
+/FMOD/.unsaved/
+
+# File rác hệ điều hành & gói build
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+Thumbs.db
+.DS_Store

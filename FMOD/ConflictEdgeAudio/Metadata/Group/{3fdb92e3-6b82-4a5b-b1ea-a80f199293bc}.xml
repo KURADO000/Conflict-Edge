@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{3fdb92e3-6b82-4a5b-b1ea-a80f199293bc}">
+		<property name="name">
+			<value>Music</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{98f0cb91-296d-4975-b5bc-d5c93a721df3}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{5307232c-3569-46d0-8a58-94240a58ee98}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{7bd339c0-0a26-4479-9810-a8a7f560565e}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{98f0cb91-296d-4975-b5bc-d5c93a721df3}">
+		<relationship name="effects">
+			<destination>{101e76c2-05a8-4e2d-8faa-be515076c81a}</destination>
+			<destination>{cb8b00b7-b873-4187-9cc7-aa2e20549b08}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{5307232c-3569-46d0-8a58-94240a58ee98}" />
+	<object class="LowpassEffect" id="{101e76c2-05a8-4e2d-8faa-be515076c81a}">
+		<property name="cutoff">
+			<value>20000</value>
+		</property>
+	</object>
+	<object class="MixerBusFader" id="{cb8b00b7-b873-4187-9cc7-aa2e20549b08}" />
+</objects>
